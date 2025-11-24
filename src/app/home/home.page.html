@@ -1,6 +1,6 @@
 <ion-header>
   <ion-toolbar>
-    <ion-title>DivisApp 20006075</ion-title>
+    <ion-title class="ion-text-center">DivisApp 20006075</ion-title>
   </ion-toolbar>
 </ion-header>
 
@@ -19,8 +19,8 @@
     </ion-item>
 
     <div style="margin-top:16px;">
-      <ion-button expand="block" type="submit">Convertir a dólares</ion-button>
-      <ion-button expand="block" fill="outline" (click)="reset()">Reset</ion-button>
+      <ion-button expand="block" type="submit" color="danger">Convertir a dólares</ion-button>
+      <ion-button expand="block" fill="outline" color="danger" (click)="reset()">Reset</ion-button>
     </div>
   </form>
 
@@ -30,7 +30,7 @@
         <ion-card-title>Resultado</ion-card-title>
       </ion-card-header>
       <ion-card-content>
-        <p>{{ quetzales | number:'1.2-2' }} GTQ = <strong>\${{ resultado }}</strong> USD</p>
+        <p>Q{{ quetzales | number:'1.2-2' }} = <strong>{{ resultado }}</strong> USD</p>
         <p class="small">Tasa usada: Q8.00 = 1 USD</p>
       </ion-card-content>
     </ion-card>
